@@ -42,14 +42,15 @@ type Update struct {
 }
 
 type Post struct {
-	ID      string   `json:"id"`
-	Title   string   `json:"title"`
-	Folder  string   `json:"folder"`
-	Date    string   `json:"date"`
-	Excerpt string   `json:"excerpt"`
-	WIP     bool     `json:"wip,omitempty"`
-	Updates []Update `json:"updates,omitempty"`
-	Content string   `json:"content"`
+	ID        string   `json:"id"`
+	Title     string   `json:"title"`
+	Folder    string   `json:"folder"`
+	Date      string   `json:"date"`
+	Excerpt   string   `json:"excerpt"`
+	Thumbnail string   `json:"thumbnail,omitempty"`
+	WIP       bool     `json:"wip,omitempty"`
+	Updates   []Update `json:"updates,omitempty"`
+	Content   string   `json:"content"`
 }
 
 type Site struct {

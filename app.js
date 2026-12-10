@@ -563,7 +563,9 @@ function openFolder(folderId) {
         <div class="post-item" role="button" tabindex="0"
              onclick="openPost('${post.id}')"
              onkeydown="if(event.key==='Enter')openPost('${post.id}')">
-          <span class="post-item-icon">${folderId === 'kristofer' ? '🏢' : '📄'}</span>
+          ${post.thumbnail
+            ? `<img class="post-item-thumb" src="${post.thumbnail}" alt="" loading="lazy">`
+            : `<span class="post-item-icon">${folderId === 'kristofer' ? '🏢' : '📄'}</span>`}
           <div>
             <div class="post-item-title">${post.title}${post.wip ? '<span class="post-item-wip" title="Work in progress">🚧</span>' : ''}</div>
             <div class="post-item-meta">${formatDate(post.date)}${latestUpdate(post) ? ` &nbsp;·&nbsp; updated ${formatDateTime(latestUpdate(post).date)}` : ''}</div>
